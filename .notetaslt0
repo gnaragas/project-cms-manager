@@ -1,0 +1,20 @@
+Flexible Sections (Blocks)
+
+Hero
+Text
+Gallery
+
+Call to Action
+
+Templates
+SEO Fields
+Improved PageResource (Admin Side)
+Table / Admin List
+      Add multiple sections per page
+      Choose page templates
+      Set SEO info
+
+Layout Blade
+      Create a layout file that all client pages will use:
+2️Page Blade
+Controller
